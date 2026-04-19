@@ -1,0 +1,9 @@
+assets/vendor/
+assets/js/
+assets/css/
+assets/phpmailer/
+assets/icons/
+uploads/
+.env
+.DS_Store
+Thumbs.db
